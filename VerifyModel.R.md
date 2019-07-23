@@ -1,16 +1,16 @@
-### VerifyModel.R
+# VerifyModel.R
 
 `VerifyModel.R` is a script to automatically perform a simple round of validation on a set of modules with a rxncon "master" list.
 
 ![Verification simulation flowchart](https://i.ibb.co/5KjFpwT/image.png)
 
-#### Running
+## Running
 
 Run `VerifyModel.R` by sourcing it directly (`./VerifyModel.R`) or with `Rscript` (`Rscript ./VerifyModel.R`).
 
 Parameters can be set as command-line arguments (`VerifyModel.R --arg="value"`) or in a config file (`VerifyModel.R --config="/path/to/config.R"`, see below for config file format). Command-line arguments override parameters set in the config file.
 
-##### Parameters
+### Parameters
 
 - `kboolnetPath`: Root directory of the kboolnet repository
 - `rxnconPath`: Directory where the `rxncon2boolnet.py` script is stored (likely `~/.local/bin`)
@@ -22,7 +22,7 @@ Parameters can be set as command-line arguments (`VerifyModel.R --arg="value"`) 
 - `ligands`: Comma-separated rxncon name(s) of ligand node(s) to be toggled in verification simulation.
 - `maxrounds`: Maximum number of rounds of simulation VerifyModel.R will perform before stopping (default = 20)
 
-##### Config file
+### Config file
 
 Config files should be `.R` files following this general format:
 
@@ -37,7 +37,7 @@ config <- list(
 
 See `examples/VerifyModelConfig.R` for an example.
 
-#### Output
+## Output
 
 `VerifyModel.R` will output the following files:
 
