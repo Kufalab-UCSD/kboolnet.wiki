@@ -4,7 +4,7 @@
 
 ## Running
 
-Run `PlotPathComp.R` by sourcing it directly (`./VerifyModel.R <file1> <file2> <output>`) or with `Rscript` (`Rscript ./VerifyModel.R <file1> <file2> <output>`). `<file1>` and `<file2>` should both be .csv files of `rxncon` paths/attractors. `<output>` is an optional argument that sets the base path for the outputted graphs.
+Run `PlotPathComp.R` by sourcing it directly (`./PlotPathComp.R <file1> <file2> <output>`) or with `Rscript` (`Rscript ./PlotPathComp.R <file1> <file2> <output>`). `<file1>` and `<file2>` should both be .csv files of `rxncon` paths/attractors. `<output>` is an optional argument that sets the base path for the outputted graphs.
 
 ## Output
 
