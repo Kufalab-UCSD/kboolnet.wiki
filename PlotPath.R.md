@@ -1,4 +1,4 @@
-# VerifyModel.R
+# PlotPath.R
 
 `PlotPath.R` is a script that serves as a command-line wrapper for the `plotPath` function (with some additional functionality).
 
