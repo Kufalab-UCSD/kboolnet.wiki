@@ -18,7 +18,8 @@ Parameters can be set as command-line arguments (`VerifyModel.R --arg="value"`) 
 - `modules`: Comma-separated modules to be loaded from master rxncon file. Omit this argument or leave it blank to load all modules.
 - `minQuality`: Minimum quality for a rxncon rule to be loaded, default: 0. Rules without a quality tag are always loaded (Is this a good default behavior, or should it be changed?)
 - `out`: Folder to which output files will be written, default: `./`
-- `ligands`: Comma-separated rxncon name(s) of ligand node(s) to be toggled in verification simulation.
+- `ligands`: Comma-separated rxncon name(s) of ligand components(s) to be toggled in verification simulations.
+- `inhib`: Comma-separated rxncon name(s) of ligand node(s)/component(s) to be inhibited in verification simulations.
 - `maxrounds`: Maximum number of rounds of simulation VerifyModel.R will perform before stopping (default = 20)
 
 ### Config file
