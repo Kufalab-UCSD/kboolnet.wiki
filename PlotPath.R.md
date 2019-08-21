@@ -11,7 +11,7 @@ Parameters can be set as command-line arguments (`PlotPath.R --arg="value"`) or 
 ### Parameters
 
 - `kboolnetPath`: Root directory of the kboolnet repository
-- `file`: Path of local master rxncon file (mutually exclusive with `--driveFile`)
+- `file`: Path of local master rxncon file
 - `nodes`: Comma-separated list of nodes to be displayed in the plot. [default: all nodes]
 - `out`: Name of PDF file to which plot should be written. [default: `./plot.PDF`]
 - `nodomains`: Remove domains from the output plot? [default: FALSE]
