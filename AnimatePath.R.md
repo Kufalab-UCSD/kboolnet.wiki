@@ -31,5 +31,5 @@ Parameters can be set as command-line arguments (`VerifyModel.R --arg="value" -a
 
 - `--file` or `-f`: Name of csv file containing path/attractor to be animated.
 - `--out` or `-o`: Name of mp4 file to which animation should be written. [default: animation.mp4]
-- `--zoom` or `-z`: Zoom factor for Cytoscape render. [default: 200]
+- `--zoom` or `-z`: Zoom factor for Cytoscape render. Higher = higher quality [default: 200]
 - `--textsize` or `-t`: Size of frame number label. [default: 50]
