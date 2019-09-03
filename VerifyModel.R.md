@@ -13,7 +13,7 @@ Parameters can be set as command-line arguments (`VerifyModel.R --arg="value"`) 
 ### Parameters
 
 - `kboolnetPath`: Root directory of the kboolnet repository
-- `file`: Name of csv file containing path/attractor to be plotted.
+- `file`: Path to master rxncon file.
 - `driveFile`: Name or URL of master rxncon file on Google Drive (mutually exclusive with `--file`)
 - `modules`: Comma-separated modules to be loaded from master rxncon file. Omit this argument or leave it blank to load all modules.
 - `minQuality`: Minimum quality for a rxncon rule to be loaded, default: 0. Rules without a quality tag are always loaded (Is this a good default behavior, or should it be changed?)
