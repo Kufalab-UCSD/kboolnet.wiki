@@ -4,7 +4,7 @@
 
 ## Running
 
-Run `rxncon2stategraph.py` using `python3 extract_modules.py <excel file> --<parameter> <
+Run `rxncon2stategraph.py` using `python3 extract_modules.py <excel file> --<parameter> <text>`
 
 
 ```
