@@ -1,12 +1,12 @@
-# ScoreNetMIDAS.R
+# ScoreNet.R
 
-`ScoreNetMIDAS.R` is a script to automatically score a _rxncon_ model based on data provided in a MIDAS-format Excel file. 
+`ScoreNet.R` is a script to automatically score a _rxncon_ model based on data provided in a MIDAS-format Excel file. 
 
 ## Running
 
-Run `ScoreNetMIDAS.R` by sourcing it directly (`./ScoreNetMIDAS.R`) or with `ScoreNetMIDAS.R` (`Rscript ./ScoreNetMIDAS.R`).
+Run `ScoreNet.R` by sourcing it directly (`./ScoreNet.R`) or with `Rscript` (`Rscript ./ScoreNetMIDAS.R`).
 
-Parameters can be set as command-line arguments (`ScoreNetMIDAS.R --arg value`) or in a config file (`ScoreNetMIDAS.R --config /path/to/config.R`, see below for config file format). Command-line arguments override parameters set in the config file.
+Parameters can be set as command-line arguments (`ScoreNet.R --arg value`) or in a config file (`ScoreNet.R --config /path/to/config.R`, see below for config file format). Command-line arguments override parameters set in the config file.
 
 ### Parameters
 
