@@ -2,6 +2,31 @@
 
 `ScoreNet.R` is a script to automatically score a _rxncon_ model based on data provided in a MIDAS-format Excel file. 
 
+## Experimental database format
+
+### Sheets
+The Excel/Google Sheets file should be composed of one treatment definition sheet (titled TreatmentDefs) and as many experimental data sheets as desired (recommended: one sheet per article).
+
+### TreatmentDefs Sheet
+
+The TreatmentDefs sheet can be used to define the different types of treatments that were applied. The TreatmentDefs sheet should include five (5) columns: `!Name`, `!Type`, `!Nodes`, `!Components`, and `!Notes`. For each entry in the sheet, values must be provided for `!Name` and `!Type` columns and at least one of the `!Nodes` or `!Component` columns.
+
+|  Column |  Description |
+|---|---|
+| `!Name`  | Name of the treatment. This name should be unique and will be used to identify the treatment in experimental data sheets.  |
+| `!Type` | The type of treatment being applied. Can be one of three types: 1. KO/Knockout: Knockdown/knockout of a component. The corresponding nodes will be permanently fixed off before simulation. 2. Inhib/Inhibition/I: Inhibitor of a reaction. The corresponding nodes will be fixed off during the “inhibition only” and “both” rounds of simulation. 3. Stim/Stimulus/S: Stimulus. These nodes will be turned on during the “stimulus only” and “both” rounds of simulation. |
+| `!Nodes` | Comma-separated list specifying rxncon nodes or components that are modulated by the treatment. |
+| `!Notes` | Optional |
+
+#### Example TreatmentDefs Sheet
+
+| !Name      | !Type     | !Nodes                    | !Notes                                  |   |
+|------------|-----------|---------------------------|-----------------------------------------|---|
+| Wortmannin | Inhibitor | PI3K1*_syn_PIP3           |                                         |   |
+| PTX        | Inhibitor | Gai_[CCR2]_ppi_CCR2_[Gai] | Pertussis Toxin                         |   |
+| CCL2       | Stimulus  | CCL2                      |                                         |   |
+| RacDN      | KO        | Rac_[(GnP)]-{gtp}         | Double-negative form of Rac smallGTPase |   |
+
 ## Running
 
 Run `ScoreNet.R` by sourcing it directly (`./ScoreNet.R`) or with `Rscript` (`Rscript ./ScoreNetMIDAS.R`).
