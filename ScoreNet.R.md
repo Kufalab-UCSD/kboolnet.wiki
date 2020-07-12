@@ -20,12 +20,12 @@ The TreatmentDefs sheet can be used to define the different types of treatments 
 
 #### Example TreatmentDefs Sheet
 
-| !Name      | !Type     | !Nodes                    | !Notes                                  |   |
-|------------|-----------|---------------------------|-----------------------------------------|---|
-| Wortmannin | Inhibitor | PI3K1*_syn_PIP3           |                                         |   |
-| PTX        | Inhibitor | Gai_[CCR2]_ppi_CCR2_[Gai] | Pertussis Toxin                         |   |
-| CCL2       | Stimulus  | CCL2                      |                                         |   |
-| RacDN      | KO        | Rac_[(GnP)]-{gtp}         | Double-negative form of Rac smallGTPase |   |
+| !Name      | !Type     | !Nodes                    | !Notes                                  |
+|------------|-----------|---------------------------|-----------------------------------------|
+| Wortmannin | Inhibitor | PI3K1*_syn_PIP3           |                                         |
+| PTX        | Inhibitor | Gai_[CCR2]_ppi_CCR2_[Gai] | Pertussis Toxin                         |
+| CCL2       | Stimulus  | CCL2                      |                                         |
+| RacDN      | KO        | Rac_[(GnP)]-{gtp}         | Double-negative form of Rac smallGTPase |
 
 ## Running
 
