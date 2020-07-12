@@ -27,6 +27,38 @@ The TreatmentDefs sheet can be used to define the different types of treatments 
 | CCL2       | Stimulus  | CCL2                      |                                         |
 | RacDN      | KO        | Rac_[(GnP)]-{gtp}         | Double-negative form of Rac smallGTPase |
 
+### Experimental Data Sheets
+Each experimental data sheet consists of one or more tables in which experimental data is stored. These tables should be preceded by a row with left-most cell containing the value `TH:name`. The name field is optional but highly recommended.
+
+Each sub-table should begin with a row of headers identifying each column in the subtable. Three types of headers are possible: TR, DA, and DV. Any additional headers can be used for notes/comments and will be ignored.
+
+| Column       | Description                                                                                                                                               |
+|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `TR:name:note` | Presence (1) or absence (0) of a given treatment. `name`: Name of the treatment being applied (as defined in the TreatmentDefs sheet). `note`: Optional note. |
+| `DA`           | Data acquisition time values.                                                                                                                             |
+| `DV:node:note` | Value of measurement. Should range from 0 to 1. Can be left blank. `node`: rxncon node corresponding to experimental measurement. `note`: Optional note.      |
+
+#### Example Experimental Data Table
+| TH:ExampleTable |          |                     |    |                |
+|-----------------|----------|---------------------|----|----------------|
+| TR:CCL2         | TR:RacDN | TR:Wortmannin:100um | DA | DV:[Migration] |
+|               1 |        0 |                   0 |  0 |              0 |
+|               1 |        1 |                   0 |  0 |              0 |
+|               1 |        0 |                   0 |  1 |              1 |
+|               1 |        1 |                   0 |  1 |            0.4 |
+|               1 |        0 |                   0 |  0 |              0 |
+|               1 |        0 |                   1 |  0 |              0 |
+|               1 |        0 |                   0 |  1 |              1 |
+|               1 |        0 |                   1 |  1 |              0 |
+
+### Note: * operator for rxncon node matching (treatment or DV)
+At times, it may be necessary to match multiple rxncon nodes that are closely related (e.g. when inhibiting a protein kinase that phosphorylates many substrates). In that case, it is possible to use the wildcard (\*) operator. This operator matches any string in its place in a non-greedy way (effectively the same as .\*? in regex).
+
+Examples:
+- Src\_p+\_\* is equivalent to: Src\_p+\_Shc\_[(P)], Src\_p+\_Raf\_[(Y341)], Src\_p+\_Pyk2\_[(P)], Src\_p+\_ELMO1\_[(P)], Src\_p+\_PI3K1A\_[p85(Y688)], and Src\_p+\_FAK\_[(P)]
+- Akt_[*]-{p} is equivalent to: Akt_[(T308)]-{p} and Akt_[(S473)]-{p}
+
+
 ## Running
 
 Run `ScoreNet.R` by sourcing it directly (`./ScoreNet.R`) or with `Rscript` (`Rscript ./ScoreNetMIDAS.R`).
