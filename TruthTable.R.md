@@ -13,10 +13,13 @@ Parameters can be set as command-line arguments (`TruthTable.R --arg="value"`) o
 - `kboolnetPath`: Root directory of the kboolnet repository
 - `rxnconPath`: Path to directory containing *rxncon* scripts.
 - `file`: Path of local master rxncon file
-- `nodes`: Comma-separated list of nodes to be displayed in the plot. [default: all nodes]
-- `out`: Name of PDF file to which plot should be written. [default: `./plot.PDF`]
-- `nodomains`: Remove domains from the output plot? [default: FALSE]
-- `ratio`: Width:height ratio of the tiles in the graph. [default: 0.8]
+- `driveFile`: File name or path of master rxncon file (on Google Drive)
+- `modules`: Comma-separated modules to be loaded from master rxncon file [default: load all modules]
+- `minQuality`: Minimum quality for rule to be loaded [default: 0]
+- `out`: Folder to which output files will be written [default: `./out/`]
+- `inputStimuli`: Comma-separated rxncon names of nodes that serve as stimulus inputs in simulation.
+- `inputInhibs`: Comma-separated rxncon names of nodes that serve as inhibitor inputs in simulation.
+- `outputs`: Comma-separated rxncon names of nodes that serve as outputs in simulation.
 
 ### Config file
 
