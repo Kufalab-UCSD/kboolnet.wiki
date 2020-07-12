@@ -11,6 +11,7 @@ Parameters can be set as command-line arguments (`TruthTable.R --arg="value"`) o
 ### Parameters
 
 - `kboolnetPath`: Root directory of the kboolnet repository
+- `rxnconPath`: Path to directory containing *rxncon* scripts.
 - `file`: Path of local master rxncon file
 - `nodes`: Comma-separated list of nodes to be displayed in the plot. [default: all nodes]
 - `out`: Name of PDF file to which plot should be written. [default: `./plot.PDF`]
