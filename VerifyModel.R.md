@@ -13,6 +13,7 @@ Parameters can be set as command-line arguments (`VerifyModel.R --arg="value"`) 
 ### Parameters
 
 - `kboolnetPath`: Root directory of the kboolnet repository
+- `rxnconPath`: Path to directory containing *rxncon* scripts.
 - `file`: Path to master rxncon file.
 - `driveFile`: Name or URL of master rxncon file on Google Drive (mutually exclusive with `--file`)
 - `modules`: Comma-separated modules to be loaded from master rxncon file. Omit this argument or leave it blank to load all modules.
@@ -20,7 +21,7 @@ Parameters can be set as command-line arguments (`VerifyModel.R --arg="value"`) 
 - `out`: Folder to which output files will be written, default: `./`
 - `ligands`: Comma-separated rxncon name(s) of ligand components(s) to be toggled in verification simulations.
 - `inhib`: Comma-separated rxncon name(s) of ligand node(s)/component(s) to be inhibited in verification simulations.
-- `maxrounds`: Maximum number of rounds of simulation VerifyModel.R will perform before stopping (default = 20)
+- `rounds`: Maximum number of rounds of simulation VerifyModel.R will perform before stopping (default = 20)
 
 ### Config file
 
