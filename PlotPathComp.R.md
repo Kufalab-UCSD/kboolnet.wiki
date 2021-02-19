@@ -30,3 +30,9 @@ config <- list(
 	...
 )
 ```
+
+## Output
+Output files will be written based on the `out` parameter, which is by default `./combined`.
+
+- `./combined_all.pdf`: Plot of all nodes specified in the `nodes` parameter.
+- `./combined_diff.pdf`: Plot of only the nodes that had differences in the two attractors and were specified in the `nodes` parameter.
