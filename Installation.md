@@ -1,0 +1,33 @@
+# Installation
+* Install python3
+* Install pip (should be pre-installed, if not follow instructions here: https://pip.pypa.io/en/stable/installing/)
+* Install rxncon with `pip install rxncon` (some issues may arise on Windows, see the following following for instructions on how to resolve them: https://rxncon.org/download_rxncon.html)
+* Install openpyxl with `pip install openpyxl`
+* Install R 4.0 (https://cran.r-project.org/bin/macosx/)
+* Set up build environment
+    * Install Rtools40 (https://cran.r-project.org/bin/windows/Rtools/, only needed on Windows)
+    * Install Xcode from the App Store (only needed on macOS)
+    * Install Rstudio (https://www.rstudio.com/products/rstudio/download/)
+        * You should now be able to open RStudio and run R commands in the terminal window
+    * Install `devtools` package by running install.packages(“devtools”) in an R shell
+* Option 1: `devtools::install_github()` (Recommended)
+    * Install kboolnet by running `devtools::install_github(“palmerito0/kboolnet”)` in an R shell 
+    * This should automatically resolve dependencies
+* Option 2: build from source (only if you want to develop stuff)
+    * Install R dependencies with `install.packages(c(“numbers”, “googledrive”, “tidyr’, “dplyr”, “ggplot2”, “egg”, “openxlsx”, “BoolNet”))`
+    * Clone/otherwise download the repository from https://github.com/palmerito0/kboolnet 
+    * Start Rstudio and perform the following steps:
+        * create a new project in the kboolnet directory 
+        * Build -> Install & Restart
+        * Run `library(kboolnet)` in an interactive R shell, unless already called by Install & 
+Restart
+* Optional: Install BioNetGen 2.5.2 by extracting the appropriate archive from https://github.com/RuleWorld/bionetgen/releases/tag/BioNetGen-2.5.2 to any directory
+* Run `setupKboolnet()` in an R shell and follow the prompts
+* Documentation on how to run the scripts can be found here: https://github.com/palmerito0/kboolnet/wiki
+* Examples illustrating how almost all parts of the package work are located in ./examples/ within the script install directory
+
+# Running scripts
+* Navigate to directory containing the config file you want to run (e.g. `cd ~/kboolnet_scripts/examples/CXCR4_toy`)
+* Run script w/ Rscript: `Rscript ~/kboolnet_scripts/VerifyModel.R -c VerifyModelConfig.R`
+    * replace `~/kboolnet_scripts/` with wherever you installed the scripts when running `setupKboolnet()`
+* More details about usage of each script  available on the github wiki https://github.com/palmerito0/kboolnet/wiki 
