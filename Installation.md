@@ -28,6 +28,6 @@ Restart
 
 # Running scripts
 * Navigate to directory containing the config file you want to run (e.g. `cd ~/kboolnet_scripts/examples/CXCR4_toy`)
-* Run script w/ Rscript: `Rscript ~/kboolnet_scripts/VerifyModel.R -c VerifyModelConfig.R`
+* Run script w/ Rscript: `Rscript ~/kboolnet_scripts/VerifyModel.R VerifyModelConfig.R`
     * replace `~/kboolnet_scripts/` with wherever you installed the scripts when running `setupKboolnet()`
 * More details about usage of each script  available on the github wiki https://github.com/palmerito0/kboolnet/wiki 
