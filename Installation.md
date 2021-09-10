@@ -3,7 +3,7 @@
 * Install pip (should be pre-installed, if not follow instructions here: https://pip.pypa.io/en/stable/installing/)
 * Install rxncon with `python -m pip install rxncon` (some issues may arise on Windows, see the following following for instructions on how to resolve them: https://rxncon.org/download_rxncon.html)
 * Install openpyxl with `python -m pip install openpyxl`
-* Install R 4.0 (https://cran.r-project.org/bin/macosx/)
+* Install R 4.0 (https://cran.r-project.org/mirrors.html)
 * Set up build environment
     * Install Rtools40 (https://cran.r-project.org/bin/windows/Rtools/, only needed on Windows)
     * Install Xcode from the App Store (only needed on macOS)
