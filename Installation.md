@@ -9,12 +9,17 @@
     * Install Xcode from the App Store (only needed on macOS)
     * Install Rstudio (https://www.rstudio.com/products/rstudio/download/)
         * You should now be able to open RStudio and run R commands in the terminal window
-    * Install `devtools` package by running install.packages(“devtools”) in an R shell
-* Option 1: `devtools::install_github()` (Recommended)
-    * Install kboolnet by running `devtools::install_github(“palmerito0/kboolnet”)` in an R shell 
+    * Install `BiocManager` package by running the following in an R shell:
+```
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install(version = "3.13")
+```
+* Option 1: `BiocManager::install("palmerito0/kboolnet")` (Recommended)
+    * Install kboolnet by running `BiocManager::install("palmerito0/kboolnet")` in an R shell 
     * This should automatically resolve dependencies
 * Option 2: build from source (only if you want to develop stuff)
-    * Install R dependencies with `install.packages(c(“numbers”, “googledrive”, “tidyr’, “dplyr”, “ggplot2”, “egg”, “openxlsx”, “BoolNet”))`
+    * Install R dependencies with `BiocManager::install(c("numbers", "BoolNet", "googledrive", "tidyr", "dplyr", "ggplot2", "egg", "openxlsx", "optparse", "igraph", "RCy3"))`
     * Clone/otherwise download the repository from https://github.com/palmerito0/kboolnet 
     * Start Rstudio and perform the following steps:
         * create a new project in the kboolnet directory 
