@@ -24,9 +24,9 @@ BiocManager::install(version = "3.13")
     * Start Rstudio and perform the following steps:
         * create a new project in the kboolnet directory 
         * Build -> Install & Restart
-        * Run `library(kboolnet)` in an interactive R shell, unless already called by Install & 
 Restart
 * Optional: Install BioNetGen 2.5.2 by extracting the appropriate archive from https://github.com/RuleWorld/bionetgen/releases/tag/BioNetGen-2.5.2 to any directory
+* Run `library(kboolnet)` in an interactive R shell, unless already called by Install & 
 * Run `setupKboolnet()` in an R shell and follow the prompts
 * Documentation on how to run the scripts can be found here: https://github.com/palmerito0/kboolnet/wiki
 * Examples illustrating how almost all parts of the package work are located in ./examples/ within the script install directory
