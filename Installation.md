@@ -1,5 +1,5 @@
 # Installation
-* Install python3
+* Install python3 (NOTE: v3.9 and later are not currently supported)
 * Install pip (should be pre-installed, if not follow instructions here: https://pip.pypa.io/en/stable/installing/)
 * Install rxncon with `python -m pip install rxncon` (some issues may arise on Windows, see the following following for instructions on how to resolve them: https://rxncon.org/download_rxncon.html)
 * Install openpyxl with `python -m pip install openpyxl`
