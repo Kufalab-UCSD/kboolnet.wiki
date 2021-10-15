@@ -14,6 +14,8 @@
 if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install(version = "3.13")
+BiocManager::install("remotes")
+
 ```
 * Option 1: `BiocManager::install("palmerito0/kboolnet")` (Recommended)
     * Install kboolnet by running `BiocManager::install("palmerito0/kboolnet")` in an R shell 
