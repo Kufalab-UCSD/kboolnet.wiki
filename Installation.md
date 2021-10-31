@@ -1,5 +1,5 @@
 # Installation
-* Install python3 (NOTE: v3.9 and later are not currently supported)
+* Install python3
 * Install pip (should be pre-installed, if not follow instructions here: https://pip.pypa.io/en/stable/installing/)
 * Install rxncon with `python -m pip install rxncon` (some issues may arise on Windows, see the following following for instructions on how to resolve them: https://rxncon.org/download_rxncon.html)
 * Install openpyxl with `python -m pip install openpyxl`
@@ -13,7 +13,6 @@
 ```
 if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
-BiocManager::install(version = "3.13")
 BiocManager::install("remotes")
 
 ```
