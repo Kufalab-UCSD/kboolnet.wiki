@@ -12,8 +12,6 @@ Parameters should be set in a config file (`VerifyModel.R /path/to/config.R`, se
 
 ### Parameters
 
-- `kboolnetPath`: Root directory of the kboolnet repository
-- `rxnconPath`: Path to directory containing *rxncon* scripts.
 - `file`: Path to master rxncon file.
 - `driveFile`: Name or URL of master rxncon file on Google Drive (mutually exclusive with `--file`)
 - `modules`: Comma-separated modules to be loaded from master rxncon file. Omit this argument or leave it blank to load all modules.
