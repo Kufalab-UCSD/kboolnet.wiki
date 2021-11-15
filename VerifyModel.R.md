@@ -19,9 +19,9 @@ Parameters should be set in a config file (`VerifyModel.R /path/to/config.R`, se
 - `modules`: Comma-separated modules to be loaded from master rxncon file. Omit this argument or leave it blank to load all modules.
 - `minQuality`: Minimum quality for a rxncon rule to be loaded, default: 0. Rules without a quality tag are always loaded (Is this a good default behavior, or should it be changed?)
 - `out`: Folder to which output files will be written, default: `./`
-- `ligands`: Comma-separated rxncon name(s) of ligand components(s) to be toggled in verification simulations.
-- `inhib`: Comma-separated rxncon name(s) of ligand node(s)/component(s) to be inhibited in verification simulations.
 - `rounds`: Maximum number of rounds of simulation VerifyModel.R will perform before stopping (default = 20)
+- `runs`: Named 
+
 
 ### Config file
 
@@ -33,6 +33,22 @@ config <- list(
 	arg2 = FALSE,
 	arg3 = 23
 	...
+)
+```
+
+An example of such a config:
+```
+config <- list(
+    file = "model_file.xlsx",
+    out = "./VerifyModel_out",
+    runs = list(
+      default = list(
+        toggle = "Ligand"
+      ),
+      inhibited = list(
+        toggle = "Ligand"
+        off = "
+    )
 )
 ```
 
