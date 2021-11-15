@@ -6,12 +6,10 @@
 
 Run `SensitivityAnalysis.R` by sourcing it directly (`./SensitivityAnalysis.R`) or with `Rscript` (`Rscript ./SensitivityAnalysis.R`).
 
-Parameters can be set as command-line arguments (`SensitivityAnalysis.R --arg="value"`) or in a config file (`SensitivityAnalysis.R --config="/path/to/config.R"`, see below for config file format). Command-line arguments override parameters set in the config file.
+Parameters should be set in a config file (`SensitivityAnalysis.R --config="/path/to/config.R"`, see below for config file format).
 
 ### Parameters
 
-- `kboolnetPath`: Root directory of the kboolnet repository
-- `rxnconPath`: Path to directory containing rxncon scripts
 - `file`: Path of local master rxncon file
 - `driveFile`: File name or path of master rxncon file (on Google Drive)
 - `modules`: Comma-separated modules to be loaded from master rxncon file [default: load all modules]
