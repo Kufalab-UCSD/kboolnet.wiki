@@ -6,7 +6,7 @@
 
 Run `RunNFSim.R` by sourcing it directly (`./RunNFSim.R`) or with `Rscript` (`Rscript ./RunNFSim.R`).
 
-Parameters can be set as command-line arguments (`RunNFSim.R --arg="value"`) or in a config file (`RunNFSim.R --config="/path/to/config.R"`, see below for config file format). Command-line arguments override parameters set in the config file.
+Parameters should be set in a config file (`RunNFSim.R /path/to/config.R`, see below for config file format).
 
 ### Parameters
 
