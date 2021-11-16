@@ -17,7 +17,7 @@ Parameters should be set in a config file (`PlotModules.R --config="/path/to/con
 - `modules`: Comma-separated modules to be loaded from master rxncon file [default: load all modules]
 - `minQuality`: Minimum quality for rule to be loaded [default: 0]
 - `out`: Folder to which output files will be written [default: `./out/`]
-- `no-domains`: Remove domains from graph outputs [default: don't remove]
+- `nodomains`: Remove domains from graph outputs [default: don't remove]
 
 ### Config file
 
@@ -37,7 +37,7 @@ config <- list(
 `PlotModules.R` will output the following files:
 
 - `master.xlsx`: rxncon file downloaded from Google Drive
-- `all_modules.xlsx`: rxncon file containing only the modules loaded by `RunNFSim.R`
+- `all_modules.xlsx`: rxncon file containing all modules with low-quality rules filtered out
 - `node_modules.csv`: File identifying to which module(s) each node belongs
 - For each module selected:
   - `module_<name>.xlsx`: rxncon file containing only the given module
