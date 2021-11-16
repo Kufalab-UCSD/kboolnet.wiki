@@ -8,9 +8,17 @@ Example animation:
 
 ## Dependencies
 
-`AnimatePath.R` depends on two command-line tools to generate the animation from the still frames: `imagemagick` and `ffmpeg`.
+`AnimatePath.R` depends on `imagemagick` animation from the still frames.
 
 ## Before running
+
+### Generating input files
+
+The required regulatory graph can be generated using the [[PlotPath.R]] script, or by directly calling the `rxncon2regulatory.py` script on a model `.xlsx` file.
+
+Paths for animation can be generated using [[VerifyModel.R}] or [[BoolNetSim.R]].
+
+### Cytoscape setup
 
 Before running, you must properly set up Cytoscape to prepare for animation:
 
@@ -25,11 +33,25 @@ Before running, you must properly set up Cytoscape to prepare for animation:
 
 Run `AnimatePath.R` by sourcing it directly (`./VerifyModel.R`) or with `Rscript` (`Rscript ./VerifyModel.R`).
 
-Parameters can be set as command-line arguments (`VerifyModel.R --arg="value" -a value`).
+Parameters should be set in a config file (`VerifyModel.R /path/to/config.R`, see below for config file format)
+
 
 ### Parameters
 
-- `--file` or `-f`: Name of csv file containing path/attractor to be animated.
-- `--out` or `-o`: Name of mp4 file to which animation should be written. [default: animation.mp4]
-- `--zoom` or `-z`: Zoom factor for Cytoscape render. Higher = higher quality [default: 200]
-- `--textsize` or `-t`: Size of frame number label. [default: 50]
+- `file`: Name of csv file containing path/attractor to be animated.
+- `out`: Name of mp4 file to which animation should be written. [default: animation.mp4]
+- `zoom`: Zoom factor for Cytoscape render. Higher = higher quality [default: 200]
+- `textsize`: Size of frame number label. [default: 50]
+
+### Config file
+
+Config files should be `.R` files following this general format:
+
+```R
+config <- list(
+	arg1 = "string value",
+	arg2 = FALSE,
+	arg3 = 23
+	...
+)
+```
