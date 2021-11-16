@@ -6,7 +6,7 @@
 
 Run `PlotModules.R` by sourcing it directly (`./PlotModules.R`) or with `Rscript` (`Rscript ./PlotModules.R`).
 
-Parameters can be set as command-line arguments (`PlotModules.R --arg="value"`) or in a config file (`PlotModules.R --config="/path/to/config.R"`, see below for config file format). Command-line arguments override parameters set in the config file.
+Parameters should be set in a config file (`PlotModules.R --config="/path/to/config.R"`, see below for config file format).
 
 ### Parameters
 
