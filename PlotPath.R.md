@@ -6,7 +6,7 @@
 
 Run `PlotPath.R` by sourcing it directly (`./PlotPath.R`) or with `Rscript` (`Rscript ./PlotPath.R`).
 
-Parameters should be set in a config file (`PlotPath.R --config="/path/to/config.R"`, see below for config file format).
+Parameters should be set in a config file (`PlotPath.R /path/to/config.R`, see below for config file format).
 
 ### Parameters
 
