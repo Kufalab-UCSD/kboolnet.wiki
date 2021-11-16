@@ -6,7 +6,7 @@
 
 Run `SensitivityAnalysis.R` by sourcing it directly (`./SensitivityAnalysis.R`) or with `Rscript` (`Rscript ./SensitivityAnalysis.R`).
 
-Parameters should be set in a config file (`SensitivityAnalysis.R --config="/path/to/config.R"`, see below for config file format).
+Parameters should be set in a config file (`SensitivityAnalysis.R /path/to/config.R`, see below for config file format).
 
 ### Parameters
 
