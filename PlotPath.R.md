@@ -6,7 +6,7 @@
 
 Run `PlotPath.R` by sourcing it directly (`./PlotPath.R`) or with `Rscript` (`Rscript ./PlotPath.R`).
 
-Parameters can be set as command-line arguments (`PlotPath.R --arg="value"`) or in a config file (`PlotPath.R --config="/path/to/config.R"`, see below for config file format). Command-line arguments override parameters set in the config file.
+Parameters should be set in a config file (`PlotPath.R --config="/path/to/config.R"`, see below for config file format).
 
 ### Parameters
 
