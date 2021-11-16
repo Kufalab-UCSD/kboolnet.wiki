@@ -63,7 +63,7 @@ Examples:
 
 Run `ScoreNet.R` by sourcing it directly (`./ScoreNet.R`) or with `Rscript` (`Rscript ./ScoreNetMIDAS.R`).
 
-Parameters can be set as command-line arguments (`ScoreNet.R --arg value`) or in a config file (`ScoreNet.R --config /path/to/config.R`, see below for config file format). Command-line arguments override parameters set in the config file.
+Parameters should be set in a config file (`ScoreNet.R /path/to/config.R`, see below for config file format).
 
 ### Parameters
 
