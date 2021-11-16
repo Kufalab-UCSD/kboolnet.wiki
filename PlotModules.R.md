@@ -6,7 +6,7 @@
 
 Run `PlotModules.R` by sourcing it directly (`./PlotModules.R`) or with `Rscript` (`Rscript ./PlotModules.R`).
 
-Parameters should be set in a config file (`PlotModules.R --config="/path/to/config.R"`, see below for config file format).
+Parameters should be set in a config file (`PlotModules.R /path/to/config.R`, see below for config file format).
 
 ### Parameters
 
