@@ -1,12 +1,12 @@
-# PlotPathComp.R
+# PlotPathComparison.R
 
-`PlotPathComp.R` is a script to create a plot comparing two paths or attractors. It attempts to align the two attractors to maximize overlap before plotting one attractor blue and the other red, with purple representing the overlap of the two.
+`PlotPathComparison.R` is a script to create a plot comparing two paths or attractors. It attempts to align the two attractors to maximize overlap before plotting one attractor blue and the other red, with purple representing the overlap of the two.
 
 ## Running
 
-Run `PlotPathComp.R` by sourcing it directly (`./PlotPathComp.R`) or with `Rscript` (`Rscript ./PlotPathComp.R`).
+Run `PlotPathComparison.R` by sourcing it directly (`./PlotPathComparison.R`) or with `Rscript` (`Rscript ./PlotPathComparison.R`).
 
-Parameters can be set as command-line arguments (`PlotPathComp.R --arg="value"`) or in a config file (`PlotPathComp.R --config="/path/to/config.R"`, see below for config file format). Command-line arguments override parameters set in the config file.
+Parameters should be set in a config file (`PlotPathComparison.R /path/to/config.R`, see below for config file format).
 
 ### Parameters
 
