@@ -10,7 +10,7 @@ Run `extract_modules.py` using `python3 extract_modules.py --<parameter> <value>
 
 - `file`: Name of input Excel file. [required]
 - `output`: Name of output Excel file. Default: modules.xlsx
-- `modules`: Comma-separated list of modules to be extracted from input file. Put quotes around this when running from the commandline (ie `--modules "module1,module2`
+- `modules`: Comma-separated list of modules to be extracted from input file. Put quotes around this when running from the commandline (ie `--modules "module1,module2"`
 - `quality`: Minimum quality for a `rxncon` rules to be kept. Default: 0. (*Note:* currently, modules that do not have a quality assigned to them will be ignored.
 
 ## Auto-generated help
