@@ -10,7 +10,6 @@ Parameters should be set in a config file (`PlotPath.R /path/to/config.R`, see b
 
 ### Parameters
 
-- `kboolnetPath`: Root directory of the kboolnet repository
 - `file`: Name of csv file containing path/attractor to be plotted
 - `nodes`: Comma-separated list of nodes to be displayed in the plot. [default: all nodes]
 - `out`: Name of PDF file to which plot should be written. [default: `./plot.PDF`]
