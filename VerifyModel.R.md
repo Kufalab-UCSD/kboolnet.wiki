@@ -13,7 +13,7 @@ Parameters should be set in a config file (`VerifyModel.R /path/to/config.R`, se
 ### Parameters
 
 - `file`: Path to master rxncon file.
-- `driveFile`: Name or URL of master rxncon file on Google Drive (mutually exclusive with `--file`)
+- `driveFile`: Name or URL of master rxncon file on Google Drive (mutually exclusive with `file`)
 - `modules`: Comma-separated modules to be loaded from master rxncon file. Omit this argument or leave it blank to load all modules.
 - `minQuality`: Minimum quality for a rxncon rule to be loaded, default: 0. Rules without a quality tag are always loaded (Is this a good default behavior, or should it be changed?)
 - `out`: Folder to which output files will be written, default: `./`
