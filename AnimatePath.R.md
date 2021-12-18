@@ -31,9 +31,9 @@ Before running, you must properly set up Cytoscape to prepare for animation:
 
 ## Running
 
-Run `AnimatePath.R` by sourcing it directly (`./VerifyModel.R`) or with `Rscript` (`Rscript ./VerifyModel.R`).
+Run `AnimatePath.R` by sourcing it directly (`./AnimatePath.R`) or with `Rscript` (`Rscript ./AnimatePath.R`).
 
-Parameters should be set in a config file (`VerifyModel.R /path/to/config.R`, see below for config file format)
+Parameters should be set in a config file (`AnimatePath.R /path/to/config.R`, see below for config file format)
 
 
 ### Parameters
