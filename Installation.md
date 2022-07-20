@@ -14,8 +14,9 @@
 if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install("remotes")
-
 ```
+* Install system libraries: `libcurl4` and `libxml2` (only needed on linux)
+    * e.g. on Ubuntu: `sudo apt install libcurl4-openssl-dev libxml2-dev`
 * Option 1: `BiocManager::install("palmerito0/kboolnet")` (Recommended)
     * Install kboolnet by running `BiocManager::install("palmerito0/kboolnet")` in an R shell 
     * This should automatically resolve dependencies
@@ -31,6 +32,12 @@ Restart
 * Run `setupKboolnet()` in an R shell and follow the prompts
 * Documentation on how to run the scripts can be found here: https://github.com/palmerito0/kboolnet/wiki
 * Examples illustrating how almost all parts of the package work are located in ./examples/ within the script install directory
+
+# FAQ/Common Errors
+
+### `ERROR: <class 'xlrd.biffh.XLRDError'> Excel xlsx file; not supported`
+
+This error occurs due to the underlying library [xlrd](https://github.com/python-excel/xlrd) dropping support for `xlsx` files since version `2.0.0`. To fix this, either convert `xlsx` files to `xls` or downgrade xlrd to version `1.2.0` by running `pip install xlrd==1.2.0`.
 
 # Running scripts
 * Navigate to directory containing the config file you want to run (e.g. `cd ~/kboolnet_scripts/examples/CXCR4_toy`)
