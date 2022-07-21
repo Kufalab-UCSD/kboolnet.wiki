@@ -15,8 +15,8 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install("remotes")
 ```
-* Install system libraries: `libcurl4` and `libxml2` (only needed on linux)
-    * e.g. on Ubuntu: `sudo apt install libcurl4-openssl-dev libxml2-dev`
+* Install system libraries: `libssl`, `libcurl4`, and `libxml2` (only needed on linux)
+    * e.g. on Ubuntu: `sudo apt install libssl-dev libcurl4-openssl-dev libxml2-dev`
 * Option 1: `BiocManager::install("palmerito0/kboolnet")` (Recommended)
     * Install kboolnet by running `BiocManager::install("palmerito0/kboolnet")` in an R shell 
     * This should automatically resolve dependencies
