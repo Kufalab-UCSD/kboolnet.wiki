@@ -1,5 +1,7 @@
-# Manual installation
-The manual installation of kboolnet consists of three main tasks: 1. installing rxncon and its dependencies, 2. installing the kboolnet R package, and 3. setting up the kboolnet package.
+The kboolnet package and associated dependencies can be installed locally/manually or can be accessed via a prebuilt Docker container. Docker installation is recommended for most users, as this method packages kboolnet along with all its dependencies into a single container.
+
+# Local/manual installation
+The installation of kboolnet consists of three main tasks: 1. installing rxncon and its dependencies, 2. installing the kboolnet R package, and 3. setting up the kboolnet package.
 
 Manual installation has been tested on the following platforms:
 - Windows 10
@@ -71,4 +73,6 @@ One of the packages rxncon depends on, PyEDA, does not compile successfully on W
 This error occurs due to the underlying library [xlrd](https://github.com/python-excel/xlrd) dropping support for `xlsx` files since version `2.0.0`. To fix this, either convert `xlsx` files to `xls` or downgrade xlrd to version `1.2.0` by running `python -m pip install xlrd==1.2.0`.
 
 # Docker container installation
+
+***TODO***
 
