@@ -47,7 +47,7 @@ Once all build dependencies are installed, the kboolnet R package can be install
     * Create a new project in the kboolnet directory 
     * Build -> Install & Restart
 
-## Optional: install BioNetGen
+### Optional: install BioNetGen
 To allow for BioNetGen rule-based reaction modeling, install BioNetGen 2.5.2 by downloading and extracting the appropriate archive from https://github.com/RuleWorld/bionetgen/releases/tag/BioNetGen-2.5.2
 
 ## Set up kboolnet package
