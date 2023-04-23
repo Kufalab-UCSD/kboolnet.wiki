@@ -53,14 +53,13 @@ To allow for BioNetGen rule-based reaction modeling, install BioNetGen 2.5.2 by 
 ## Set up kboolnet package
 * Run `library(kboolnet)` in an interactive R shell, unless already called by Install & 
 * Run `setupKboolnet()` in an R shell and follow the prompts
-* Documentation on how to run the scripts can be found here: https://github.com/palmerito0/kboolnet/wiki
-* Examples illustrating how almost all parts of the package work are located in ./examples/ within the script install directory
-
 ## Running the scripts
 * Navigate to directory containing the config file you want to run (e.g. `cd ~/kboolnet_scripts/examples/CXCR4_toy`)
 * Run script w/ Rscript: `Rscript ~/kboolnet_scripts/VerifyModel.R VerifyModelConfig.R`
     * replace `~/kboolnet_scripts/` with the directory where the scripts were installed during `setupKboolnet()`
-* More details about usage of each script  available on the github wiki https://github.com/palmerito0/kboolnet/wiki 
+* More details about usage are available on each script's wiki page
+* Examples illustrating how almost all parts of the package work are located in ./examples/ within the script install directory
+
 
 ## FAQ/Common Errors
 
