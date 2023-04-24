@@ -10,7 +10,7 @@ Manual installation has been tested on the following platforms:
 
 ## Installing rxncon
 * Install python3
-* Install python3-devel (only needed on linux)
+* Install python3-dev/python3-devel (only needed on linux)
 * Install pip (should be installed along with python3, if not follow instructions here: https://pip.pypa.io/en/stable/installing/)
 * Install rxncon with `python -m pip install rxncon`
     * There is a known issue with installation of PyEDA, a library rxncon depends on, on Windows. See the installation FAQ for instructions on how to resolve this.
