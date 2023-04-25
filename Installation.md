@@ -63,16 +63,6 @@ To allow for BioNetGen rule-based reaction modeling, install BioNetGen 2.5.2 by 
 * Examples illustrating how almost all parts of the package work are located in ./examples/ within the script install directory
 
 
-## FAQ/Common Errors
-
-### Unable to install rxncon due to PyEDA compilation failure
-
-One of the packages rxncon depends on, PyEDA, does not compile successfully on Windows. To circumvent this, download a precompiled binary of PyEDA that matches your current python version (execute `python --version` to see which version of python is currently installed) at the following link: https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyeda. The binary can then be installed using pip: `python -m pip install <path to PyEDA binary>`.
-
-### `ERROR: <class 'xlrd.biffh.XLRDError'> Excel xlsx file; not supported`
-
-This error occurs due to the underlying library [xlrd](https://github.com/python-excel/xlrd) dropping support for `xlsx` files since version `2.0.0`. To fix this, either convert `xlsx` files to `xls` or downgrade xlrd to version `1.2.0` by running `python -m pip install xlrd==1.2.0`.
-
 # Docker container installation
 
 ***TODO***
