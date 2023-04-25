@@ -1,4 +1,4 @@
-The kboolnet package and associated dependencies can be installed locally/manually or can be accessed via a prebuilt Docker container. Docker installation is recommended for most users, as this method packages kboolnet along with all its dependencies into a single container.
+The kboolnet package and associated dependencies can be installed locally/manually or can be accessed via a prebuilt Docker container.
 
 # Local/manual installation
 The installation of kboolnet consists of three main tasks: 1. installing rxncon and its dependencies, 2. installing the kboolnet R package, and 3. setting up the kboolnet package.
