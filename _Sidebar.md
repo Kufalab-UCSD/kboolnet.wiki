@@ -4,6 +4,8 @@
     * [[Running scripts]]
     * [[FAQ]]
 * Verify
+    * [[VerifyModel.R]]
+* Validate
     * [[TruthTable.R]]
     * [[SensitivityAnalysis.R]]
     * [[ScoreNet.R]]
