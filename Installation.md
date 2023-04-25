@@ -53,10 +53,11 @@ Once all build dependencies are installed, the kboolnet R package can be install
 #### Manually build from source
 * Install R dependencies with `BiocManager::install(c("numbers", "BoolNet", "googledrive", "tidyr", "dplyr", "ggplot2", "egg", "openxlsx", "optparse", "igraph", "RCy3", "rappdirs"))`
 * Clone/otherwise download the repository from https://github.com/Kufalab-UCSD/kboolnet
-* Install Rstudio (https://posit.co/products/open-source/rstudio/)
-* Start Rstudio and perform the following steps:
+* Build the package and install it. This can be done via command line, but we recommend using Rstudio.
+    * Install Rstudio (https://posit.co/products/open-source/rstudio/)
+    * Start Rstudio
     * Create a new project in the kboolnet directory 
-    * Build -> Install & Restart
+    * In the menu bar, click Build -> Install & Restart
 
 ### Optional: install BioNetGen
 To allow for BioNetGen rule-based reaction modeling, install BioNetGen 2.5.2 by downloading and extracting the appropriate archive from https://github.com/RuleWorld/bionetgen/releases/tag/BioNetGen-2.5.2
