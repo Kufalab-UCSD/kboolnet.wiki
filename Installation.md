@@ -19,7 +19,7 @@ Manual installation has been tested on the following platforms:
 * Install openpyxl with `python -m pip install openpyxl`
 
 ## Installing the kboolnet R package
-### Installing kboolnet system build dependencies
+### Installing system build dependencies
 #### Windows
 * Install R version 4.0 or above (https://cran.r-project.org/)
 * Install Rtools (https://cran.r-project.org/bin/windows/Rtools/)
@@ -35,7 +35,7 @@ Manual installation has been tested on the following platforms:
 * Install R version 4.0 or above (https://cran.r-project.org/)
 * Install Xcode from the App Store or by running `xcode-select --install`
 
-### Installing kboolnet R build dependencies
+### Installing R build dependencies
 * Install `devtools` R package by running `install.packages('devtools')` in an R shell
 * Install `BiocManager` R package by running the following in an R shell:
 ```
