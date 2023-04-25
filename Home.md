@@ -16,20 +16,27 @@ Once written, a rxncon model can be converted into an executable Boolean network
 
 ![image](https://user-images.githubusercontent.com/5355463/234134603-7ead19b9-3242-4fcb-bf0c-85fe4dc53737.png)
 
-### Verification
-Verification is the process of ensuring a model is internally consistent and is carried out by the [[VerifyModel.R]] script. [[VerifyModel.R]] formal verifies a model by measuring both its ability to respond to repeated rounds of ligand treatment and the consistency between Boolean steady states representing the same biological state. 
+### Verify
+Verification is the process of ensuring a model is internally consistent and is carried out by the [[VerifyModel.R]] script. [[VerifyModel.R]] formally verifies a model by measuring both its ability to respond to repeated rounds of ligand treatment and the consistency between Boolean steady states representing the same biological state.
 
-### Validation
-Validation is the process
+### Validate
+Validation is the process of assessing a model's agreement with experimental data and expectations for its behavior. Three scripts are available for model validation:
 
-### Visualization
+1. [[TruthTable.R]] - Simulate a model under all possible combinations of given activators/inhibitors and plot their effect on selected output nodes.
+2. [[SensitivityAnalysis.R]] - Measure effect of individually inhibiting each node in the model on the effect a ligand has on a set of output nodes
+3. [[ScoreNet.R]] - Simulate a model under perturbations encoded in a database of experimental data and compare simulation results to real-world observations
 
+
+### Visualize
+
+1. [[PlotPath.R]] - Plot the trajectory of a Boolean network
+2. [[PlotPathComparison.R]] - Overlay two Boolean network trajectories, showing their similarities and differences
+3. [[AnimatePath.R]] - Animate the regulatory graph of a rxncon model based on a Boolean network trajectory
+4. [[PlotModules.R]] - Make regulatory graphs for each module in a rxncon model
 
 # How do I install and use kboolnet?
 
-## Installation
-
-## Usage
+Refer to [[Installation]] for installation instructions, [[Running scripts]] for a guide on how to use the kboolnet scripts, and the [[FAQ]] for solutions to problems frequently encountered during installation and use. 
 
 # Who developed kboolnet?
 
