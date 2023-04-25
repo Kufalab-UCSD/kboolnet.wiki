@@ -33,4 +33,4 @@ Validation is the process
 
 # Who developed kboolnet?
 
-The kboolnet package and associated scripts were developed by Willow Carretero Chavez, Marcus Krantz, Edda Klipp, and Irina Kufareva. Many thanks are given to Alexis Llona and other members of the Kufareva Lab for assistance in testing kboolnet.
+The kboolnet package and associated scripts were developed by Willow Carretero Chavez, Marcus Krantz, Edda Klipp, and Irina Kufareva. Many thanks are given to Alexis Lona and other members of the Kufareva Lab for assistance in testing kboolnet.
