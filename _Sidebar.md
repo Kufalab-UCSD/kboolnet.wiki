@@ -4,7 +4,7 @@
     * [[Running scripts]]
     * [[FAQ]]
 * Verify
-    * [[TruthTables.R]]
+    * [[TruthTable.R]]
     * [[SensitivityAnalysis.R]]
     * [[ScoreNet.R]]
 * Visualize
