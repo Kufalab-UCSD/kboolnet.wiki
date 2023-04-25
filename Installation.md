@@ -7,6 +7,8 @@ Manual installation has been tested on the following platforms:
 - Windows 10
 - Ubuntu 21.10, 20.04.1
 - Fedora 37
+- CentOS 7
+- MacOS 13.2.1
 
 ## Installing rxncon
 * Install python3
