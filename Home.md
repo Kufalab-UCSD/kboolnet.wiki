@@ -36,7 +36,7 @@ Validation is the process of assessing a model's agreement with experimental dat
 
 # How do I install and use kboolnet?
 
-Refer to [[Installation]] for installation instructions, [[Running scripts]] for a guide on how to use the kboolnet scripts, and the [[FAQ]] for solutions to problems frequently encountered during installation and use. 
+Refer to [[Installation]] for installation instructions, [[Running scripts]] for a guide on how to use the kboolnet scripts, and [[FAQ and possible errors]] for solutions to problems frequently encountered during installation and use. 
 
 # Who developed kboolnet?
 
