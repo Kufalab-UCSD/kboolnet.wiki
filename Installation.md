@@ -15,18 +15,27 @@ Manual installation has been tested on the following platforms:
 * Install python3-dev/python3-devel (only needed on linux)
 * Install pip (should be installed along with python3, if not follow instructions here: https://pip.pypa.io/en/stable/installing/)
 * Install rxncon with `python -m pip install rxncon`
-    * There is a known issue with installation of PyEDA, a library rxncon depends on, on Windows. See the installation FAQ for instructions on how to resolve this.
+    * There is a known issue with installation of PyEDA, a library rxncon depends on, on Windows. See the [[FAQ]] for instructions on how to resolve this.
 * Install openpyxl with `python -m pip install openpyxl`
 
 ## Installing the kboolnet R package
-### Installing kboolnet build dependencies
-* Install R version 4.0 or above (https://cran.r-project.org/mirrors.html)
-    * Note that both `R-base`/`R-core` AND `R-base-dev`/`R-core-dev` packages are required
-* Install Rtools (https://cran.r-project.org/bin/windows/Rtools/, only needed on Windows)
-* Install Xcode from the App Store (only needed on macOS)
-* Install system libraries: `libssl`, `libcurl4`, and `libxml2` (only needed on linux)
+### Installing kboolnet system build dependencies
+#### Windows
+* Install R version 4.0 or above (https://cran.r-project.org/)
+* Install Rtools (https://cran.r-project.org/bin/windows/Rtools/)
+
+#### Linux
+* Install R version 4.0 or above (https://cran.r-project.org/)
+* Install system libraries: `libssl`, `libcurl4`, and `libxml2`
+    * NOTE: THIS IS NOT AN EXHAUSTIVE LIST. Installation of the `devtools` R package in the next step may still fail. If it does, carefully read the output of `install.packages("devtools")`, identify which libraries are missing, and install them.
     * on Ubuntu: `sudo apt install libssl-dev libcurl4-openssl-dev libxml2-dev`
     * on Fedora: `sudo dnf install openssl-devel libcurl-devel libxml2-devel`
+
+#### MacOS
+* Install R version 4.0 or above (https://cran.r-project.org/)
+* Install Xcode from the App Store or by running `xcode-select --install`
+
+### Installing kboolnet R build dependencies
 * Install `devtools` R package by running `install.packages('devtools')` in an R shell
 * Install `BiocManager` R package by running the following in an R shell:
 ```
