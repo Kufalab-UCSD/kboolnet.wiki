@@ -12,19 +12,24 @@ A rxncon model's specification consists of a list of reactions, a list of contin
 
 ## Where does kboolnet come in?
 
-Once written, a rxncon model can be converted into an executable Boolean network. This network can then be simulated beginning at an initial state until it reaches a finite-size loop of Boolean states (hereafter an "attractor"). The kboolnet toolkit can be used to verify, validate, and visualize the behavior of these Boolean networks and the associated rxncon model. The toolkit also provides an interface with Google Drive, allowing for the cloud storage and collaborative editing of rxncon models.
+Once written, a rxncon model can be converted into an executable Boolean network. The kboolnet toolkit can be used to verify, validate, and visualize the behavior of these Boolean networks and the associated rxncon model. The toolkit also provides an interface with Google Drive, allowing for the cloud storage and collaborative editing of rxncon models.
 
 ![image](https://user-images.githubusercontent.com/5355463/234134603-7ead19b9-3242-4fcb-bf0c-85fe4dc53737.png)
 
 ### Verification
-Verification is the process of ensuring a model is internally consistent and is carried out by the [[VerifyModel.R]] script. 
+Verification is the process of ensuring a model is internally consistent and is carried out by the [[VerifyModel.R]] script. [[VerifyModel.R]] formal verifies a model by measuring both its ability to respond to repeated rounds of ligand treatment and the consistency between Boolean steady states representing the same biological state. 
 
 ### Validation
+Validation is the process
 
 ### Visualization
 
 
-# How do I use kboolnet?
+# How do I install and use kboolnet?
+
+## Installation
+
+## Usage
 
 # Who developed kboolnet?
 
