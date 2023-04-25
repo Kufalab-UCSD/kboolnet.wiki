@@ -2,7 +2,7 @@
 * Getting started
     * [[Installation]]
     * [[Running scripts]]
-    * [[FAQ]]
+    * [[FAQ and possible errors]]
 * Verify
     * [[VerifyModel.R]]
 * Validate
