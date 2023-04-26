@@ -15,7 +15,7 @@ Manual installation has been tested on the following platforms:
 * Install python3-dev/python3-devel (only needed on linux)
 * Install pip (should be installed along with python3, if not follow instructions here: https://pip.pypa.io/en/stable/installation/)
 * Install rxncon with `python -m pip install rxncon`
-    * There is a known issue with installation of PyEDA, a library rxncon depends on, on Windows. See the [[FAQ]] for instructions on how to resolve this.
+    * There is a known issue with installation of PyEDA, a library rxncon depends on, on Windows. See [[FAQ and possible errors]] for instructions on how to resolve this.
 * Install openpyxl with `python -m pip install openpyxl`
 
 ## Installing the kboolnet R package
