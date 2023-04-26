@@ -27,9 +27,9 @@ Manual installation has been tested on the following platforms:
 #### Linux
 * Install R version 4.0 or above (https://cran.r-project.org/)
     * NOTE: Both the `R-base-core` and `R-base-dev` packages are required. Naming for these packages is inconsistent across distributions, see below for a limited list:
-        * Debian: `sudo apt install r-base r-base-dev`
-        * Ubuntu (22.04): `sudo apt install r-base-core r-base-dev`
-        * Fedora 37: `sudo dnf install R` (this installs `R-core`, `R-core-devel`, and other recommended packages)
+        * on Ubuntu (22.04): `sudo apt install r-base-core r-base-dev`
+        * on Fedora 37: `sudo dnf install R` (this installs `R-core`, `R-core-devel`, and other recommended packages)
+        * on CentOS 7: `sudo yum install` ***TODO***
 * Install system libraries: `libssl`, `libcurl4`, and `libxml2`
     * NOTE: THIS IS NOT AN EXHAUSTIVE LIST. Installation of the `devtools` R package in the next step may still fail. If it does, carefully read the output of `install.packages("devtools")`, identify which libraries are missing, and install them.
     * on Ubuntu: `sudo apt install libssl-dev libcurl4-openssl-dev libxml2-dev`
