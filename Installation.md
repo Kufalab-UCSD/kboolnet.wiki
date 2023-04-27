@@ -22,7 +22,7 @@ rxncon is a python package and requires python3. If you don’t have python3 ins
     * Fedora: `sudo dnf install python3`
 * On MacOS: `brew install python3`(more info at https://docs.brew.sh/Homebrew-and-Python)
 
-**Note for Linux users:** on some Linux distributions it may be necessary to also install the `python3-dev`/`python3-devel` packages with the system package manager (i.e. apt, yum, dnf, etc.) to provide C headers needed for *rxncon* dependency compilation.
+**Note for Linux users:** on some Linux distributions it may be necessary to also install the `python3-dev`/`python3-devel` packages with the system package manager (i.e. apt, yum, dnf, etc.) to provide C headers needed for rxncon dependency compilation.
 
 Following installation, make sure the directory where the python3 executable resides is added to the PATH system environment variable. Successful installation and PATH configuration can be verified by opening a new terminal (on Linux or MaxOS) or command prompt (on Windows) and typing `python --version` or `python3 --version`.
 
@@ -44,60 +44,80 @@ Given working installations of python3 and pip, the rxncon python package can be
 
 An additional python package required for kboolnet is openpyxl, which can be installed by running the following in the command line: `python -m pip install openpyxl`.
 
-Successful installation of both rxncon and openpyxl can be verified by typing `python -c "import rxncon; import openpyxl"` at the command line; if both packages are properly installed, no errors will be produced.
+Successful installation of both rxncon and openpyxl can be verified by typing `python -c "import rxncon; import openpyxl"` at the command line; if both packages are properly installed, no errors will be reported.
 
-## Installing the kboolnet R package
-### Installing system build dependencies
+## Installing R and setting up an R build environment
+
+### Installing R
+kboolnet is an R package and requires a working installation of R version 4.0 or above. If you don’t have R installed on your computer, download and install it by following the instructions on https://cran.r-project.org/.
+
+Following installation, make sure the directory where the R and Rscript executables reside is added to the PATH system environment variable. Successful installation and PATH configuration can be verified by opening a new terminal (on Linux or MaxOS) or command prompt (on Windows) and running `R --version` and `Rscript --version`.
+
+### Optional: Installing Rstudio
+Rstudio is an IDE for R which facilitates R script and package development. We recommend you install it by following the instructions at https://posit.co/download/rstudio-desktop/.
+
+### Setting up an R build environment
+kboolnet is an R package that is compiled from source; for this reason, it requires an R build environment.
+
 #### Windows
-* Install R version 4.0 or above (https://cran.r-project.org/)
-* Install Rtools (https://cran.r-project.org/bin/windows/Rtools/)
+First, install RTools from https://cran.r-project.org/bin/windows/Rtools/. Then install the devtools R package by running `install.packages("devtools")` in an R session. 
 
 #### Linux
-* Install R version 4.0 or above (https://cran.r-project.org/)
-    * NOTE: Both the `R-base-core` and `R-base-dev` packages are required. Naming for these packages is inconsistent across distributions, see below for a limited list:
-        * on Ubuntu (22.04): `sudo apt install r-base-core r-base-dev`
-        * on Fedora 37: `sudo dnf install R` (this installs `R-core`, `R-core-devel`, and other recommended packages)
-        * on CentOS 7: `sudo yum install` ***TODO***
-* Install system libraries: `libssl`, `libcurl4`, and `libxml2`
-    * NOTE: THIS IS NOT AN EXHAUSTIVE LIST. Installation of the `devtools` R package in the next step may still fail. If it does, carefully read the output of `install.packages("devtools")`, identify which libraries are missing, and install them.
-    * on Ubuntu: `sudo apt install libssl-dev libcurl4-openssl-dev libxml2-dev`
-    * on Fedora: `sudo dnf install openssl-devel libcurl-devel libxml2-devel`
+Install the devtools R package by running `install.packages("devtools")` in an R session.
+
+This will likely result in multiple errors due to missing system libraries. The exact list of necessary libraries is strongly system-dependent, but *may* include the following: libssl, libcurl, libxml, libfontconfig, libfreetype, libpng, libtiff, libjpeg, etc. **THIS IS NOT AN EXHAUSTIVE LIST.** Fortunately, the output of `install.packages(“devtools”)` provides a clear indication of what is missing; follow its instructions and install the missing libraries using the system terminal (not the R session). For example:
+
+* on Ubuntu: sudo apt install libssl-dev libcurl4-openssl-dev libxml2-dev
+* on Fedora: sudo dnf install openssl-devel libcurl-devel libxml2-devel
+* etc.
+
+Once system library dependencies are in place, run `install.packages(“devtools”)` in the R session again. It may be necessary to repeat this process multiple times.
 
 #### MacOS
-* Install R version 4.0 or above (https://cran.r-project.org/)
-* Install Xcode from the App Store or by running `xcode-select --install`
+To provide necessary build tools such as C, C++, and Fortran compilers, install Xcode from the App Store or by running `xcode-select --install`. Afterward, install the devtools R package by running `install.packages("devtools")` in an R session. 
 
-### Installing R build dependencies
-* Install `devtools` R package by running `install.packages('devtools')` in an R shell
-* Install `BiocManager` R package by running the following in an R shell:
+## Building and installing the kboolnet R package
+kboolnet depends on R packages located in the (Bioconductor)[https://www.bioconductor.org/] repository. In order to install them, the BiocManager R package manager is required. BiocManager can be installed by running the following in an R shell: 
+
 ```
 if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install("remotes")
 ```
 
-### Installing kboolnet itself
-Once all build dependencies are installed, the kboolnet R package can be installed using either `BiocManager::install()` or by manually building the package from source. The `BiocManager` method is highly recommended for most users; manually building from source is only necessary during package development.
+It is now possible to install the kboolnet R package using either `BiocManager::install()` or by manually building the package from source. The `BiocManager` method is highly recommended for most users as it automatically resolves kboolnet's R package dependencies. Manually building from source is only necessary during package development.
 
 #### `BiocManager` method
-* Install kboolnet by running `BiocManager::install("Kufalab-UCSD/kboolnet")` in an R shell 
+Install kboolnet by running `BiocManager::install("Kufalab-UCSD/kboolnet")` in an R shell. Verify the installation by running `library(kboolnet)` in an R shell; if properly installed, no errors will be reported.
 
 #### Manually build from source
-* Install R dependencies with `BiocManager::install(c("numbers", "BoolNet", "googledrive", "tidyr", "dplyr", "ggplot2", "egg", "openxlsx", "optparse", "igraph", "RCy3", "rappdirs"))`
-* Clone/otherwise download the repository from https://github.com/Kufalab-UCSD/kboolnet
-* Build the package and install it. This can be done via command line, but we recommend using Rstudio.
-    * Install Rstudio (https://posit.co/products/open-source/rstudio/)
-    * Start Rstudio
-    * Create a new project in the kboolnet directory 
-    * In the menu bar, click Build -> Install & Restart
+Before building from source, kboolnet's R dependencies must by installed by running the following in an R session:
 
-### Optional: install BioNetGen
+```BiocManager::install(c("numbers", "BoolNet", "googledrive", "tidyr", "dplyr", "ggplot2", "egg", "openxlsx", "optparse", "igraph", "RCy3", "rappdirs"))```
+
+Then, clone or otherwise download the repository from https://github.com/Kufalab-UCSD/kboolnet. kboolnet can then by built and installed by either:
+* Starting RStudio, creating a new project in the root directory of the `kboolnet` repository, and clicking Build -> Install & Restart
+* Running the following commands in an R session:
+```
+setwd('/path/to/kboolnet/repository/root')
+pkg_build <- devtools::build()
+if ("kboolnet" %in% .packages()) detach("package:kboolnet", unload=TRUE) 
+install.packages(pkg_build)
+```
+
+Verify the installation by running `library(kboolnet)` in an R shell; if properly installed, no errors will be reported.
+
+## Optional: install BioNetGen
 To allow for BioNetGen rule-based reaction modeling, install BioNetGen 2.5.2 by downloading and extracting the appropriate archive from https://github.com/RuleWorld/bionetgen/releases/tag/BioNetGen-2.5.2
 
 ## Set up kboolnet package
-* Run `library(kboolnet)` in an interactive R shell
-* Run `setupKboolnet()` in an R shell and follow the prompts
+Now that the kboolnet R package has been installed, it must be properly configured. This is accomplished by running the following commands in an R shell and following the prompts:
+```
+`library(kboolnet)`
+`setupKboolnet()`
+```
 
+Most users will find the default configuration values (displayed in parentheses before each prompt) appropriate. To keep the default value for a prompt, simply press the Enter key.
 
 # Docker container installation
 
