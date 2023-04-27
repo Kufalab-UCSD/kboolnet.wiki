@@ -1,5 +1,7 @@
 # ScoreNet.R
 
+![image](https://user-images.githubusercontent.com/5355463/234767243-b40618ee-8bca-4b24-a088-67436abc3ab9.png)
+
 `ScoreNet.R` is a script to automatically score a _rxncon_ model based on data provided in a MIDAS-format Excel file. 
 
 ## Experimental database format
