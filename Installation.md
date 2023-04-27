@@ -10,13 +10,41 @@ Manual installation has been tested on the following platforms:
 - CentOS 7
 - MacOS 13.2.1
 
-## Installing rxncon
-* Install python3
-* Install python3-dev/python3-devel (only needed on linux)
-* Install pip (should be installed along with python3, if not follow instructions here: https://pip.pypa.io/en/stable/installation/)
-* Install rxncon with `python -m pip install rxncon`
-    * There is a known issue with installation of PyEDA, a library rxncon depends on, on Windows. See [[FAQ and possible errors]] for instructions on how to resolve this.
-* Install openpyxl with `python -m pip install openpyxl`
+## Installing python3, pip, rxncon, and relevant python dependencies
+
+### Installing python3
+rxncon is a python package and requires python3. If you don’t have python3 installed on your computer, there are several ways to install it:
+
+* Follow the instructions available at https://www.python.org/
+* On Linux:
+    * Ubuntu: `sudo apt install python3`
+    * CentOS: `sudo yum install python3`
+    * Fedora: `sudo dnf install python3`
+* On MacOS: `brew install python3`(more info at https://docs.brew.sh/Homebrew-and-Python)
+
+**Note for Linux users:** on some Linux distributions it may be necessary to also install the `python3-dev`/`python3-devel` packages with the system package manager (i.e. apt, yum, dnf, etc.) to provide C headers needed for *rxncon* dependency compilation.
+
+Following installation, make sure the directory where the python3 executable resides is added to the PATH system environment variable. Successful installation and PATH configuration can be verified by opening a new terminal (on Linux or MaxOS) or command prompt (on Windows) and typing `python --version` or `python3 --version`.
+
+### Installing pip
+rxncon is a python package and requires pip (the python package manager) for its installation. Pip is usually installed automatically alongside python3; if not, there are several ways to install it:
+
+* Follow the instructions https://pip.pypa.io/en/stable/installation/
+* On Linux:
+    * Ubuntu: `sudo apt install python3-pip`
+    * CentOS: `sudo yum install python3-pip`
+    * Fedora: `sudo dnf install python3-pip`
+
+Verify the successful installation by typing `python -m pip --version` in a terminal (on Linux or MacOS) or command prompt (on Windows).
+
+### Installing rxncon and openpyxl
+Given working installations of python3 and pip, the rxncon python package can be installed in any environment by running `python-m pip install rxncon` in the command line. More information about rxncon is available at https://rxncon.org/
+ 
+**Note for Windows users:** There is a known issue with installation of PyEDA, a package rxncon depends on, on Windows. See the [FAQ](https://github.com/Kufalab-UCSD/kboolnet/wiki/FAQ-and-possible-errors#error-class-xlrdbiffhxlrderror-excel-xlsx-file-not-supported-when-running-verifymodelrtruthtableretc) for instructions on how to resolve this.
+
+An additional python package required for kboolnet is openpyxl, which can be installed by running the following in the command line: `python -m pip install openpyxl`.
+
+Successful installation of both rxncon and openpyxl can be verified by typing `python -c "import rxncon; import openpyxl"` at the command line; if both packages are properly installed, no errors will be produced.
 
 ## Installing the kboolnet R package
 ### Installing system build dependencies
