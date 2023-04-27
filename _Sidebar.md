@@ -18,4 +18,3 @@
     * [[BoolNetSim.R]]
     * [[extract_modules.py]]
     * [[RunNFSim.R]]
-    * [[rxncon2stategraph.py]]
