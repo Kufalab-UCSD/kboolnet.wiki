@@ -40,7 +40,7 @@ rxncon is a python package and requires pip (the python package manager) for its
 Verify the successful installation by typing `python -m pip --version` in a terminal (on Linux or MacOS) or command prompt (on Windows).
 
 ### Installing rxncon and openpyxl
-Given working installations of python3 and pip, the rxncon python package can be installed in any environment by running `python-m pip install rxncon` in the command line. More information about rxncon is available at https://rxncon.org/
+Given working installations of python3 and pip, the rxncon python package can be installed in any environment by running `python -m pip install rxncon` in the command line. More information about rxncon is available at https://rxncon.org/
  
 **Note for Windows users:** There is a known issue with installation of PyEDA, a package rxncon depends on, on Windows. See the [FAQ](https://github.com/Kufalab-UCSD/kboolnet/wiki/FAQ-and-possible-errors#error-class-xlrdbiffhxlrderror-excel-xlsx-file-not-supported-when-running-verifymodelrtruthtableretc) for instructions on how to resolve this.
 
