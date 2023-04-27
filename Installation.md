@@ -136,5 +136,5 @@ Most users will find the default configuration values (displayed in parentheses 
 
 # Docker container installation
 
-***TODO***
+First, install the Docker Engine by following the instructions at https://docs.docker.com/engine/install/. Then, clone or otherwise download the repository from https://github.com/Kufalab-UCSD/kboolnet. Open a terminal and change directories to the repository root. The Docker image can then be built by running `docker build . -t kboolnet` (this will take a while to complete!).
 
