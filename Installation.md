@@ -77,7 +77,7 @@ Once system library dependencies are in place, run `install.packages(“devtools
 To provide necessary build tools such as C, C++, and Fortran compilers, install Xcode from the App Store or by running `xcode-select --install`. Afterward, install the devtools R package by running `install.packages("devtools")` in an R session. 
 
 ## Building and installing the kboolnet R package
-kboolnet depends on R packages located in the (Bioconductor)[https://www.bioconductor.org/] repository. In order to install them, the BiocManager R package manager is required. BiocManager can be installed by running the following in an R shell: 
+kboolnet depends on R packages located in the [Bioconductor](https://www.bioconductor.org/) repository. In order to install them, the BiocManager R package manager is required. BiocManager can be installed by running the following in an R shell: 
 
 ```
 if (!requireNamespace("BiocManager", quietly = TRUE))
