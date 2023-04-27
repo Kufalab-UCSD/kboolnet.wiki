@@ -116,8 +116,21 @@ Now that the kboolnet R package has been installed, it must be properly configur
 `library(kboolnet)`
 `setupKboolnet()`
 ```
-
 Most users will find the default configuration values (displayed in parentheses before each prompt) appropriate. To keep the default value for a prompt, simply press the Enter key.
+
+## A (highly) abridged version of the above 4 steps:
+* Install python3 + pip
+* Install rxncon and openpyxl using pip (`python -m pip install rxncon openpyxl`)
+* Install R
+* Install system dependencies for an R build environment
+    * Windows: RTools
+    * MacOS: Xcode
+    * Linux: many, many system libraries; R will tell you which ones to install during devtools R package installation
+* Install devtools R package (`install.packages("devtools")`)
+* Install BiocManager R package (`install.packages("BiocManager"); BiocManager::install("remotes")`)
+* Install kboolnet R package (`BiocManager::install("Kufalab-UCSD/kboolnet")`)
+* Configure the kboolnet R package (`library(kboolnet); setupKboolnet()`)
+* Done!
 
 # Docker container installation
 
