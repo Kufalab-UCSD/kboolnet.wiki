@@ -1,7 +1,7 @@
 The kboolnet package and associated dependencies can be installed locally/manually or can be accessed via a prebuilt Docker container.
 
 # Local/manual installation
-The installation of kboolnet consists of three main tasks: 1. installing rxncon and its dependencies, 2. installing the kboolnet R package, and 3. setting up the kboolnet package.
+The installation of kboolnet consists of four main tasks: 1. installing python, rxncon, and its dependencies, 2. installing R and setting up an R build environment, 3. installing the kboolnet R package, and 4. configuring the kboolnet package.
 
 Manual installation has been tested on the following platforms:
 - Windows 10
@@ -10,7 +10,7 @@ Manual installation has been tested on the following platforms:
 - CentOS 7
 - MacOS 13.2.1
 
-## Installing python3, pip, rxncon, and relevant python dependencies
+## 1. Installing python3, pip, rxncon, and relevant python dependencies
 
 ### Installing python3
 rxncon is a python package and requires python3. If you don’t have python3 installed on your computer, there are several ways to install it:
@@ -46,7 +46,7 @@ An additional python package required for kboolnet is openpyxl, which can be ins
 
 Successful installation of both rxncon and openpyxl can be verified by typing `python -c "import rxncon; import openpyxl"` at the command line; if both packages are properly installed, no errors will be reported.
 
-## Installing R and setting up an R build environment
+## 2. Installing R and setting up an R build environment
 
 ### Installing R
 kboolnet is an R package and requires a working installation of R version 4.0 or above. If you don’t have R installed on your computer, download and install it by following the instructions on https://cran.r-project.org/.
@@ -76,7 +76,7 @@ Once system library dependencies are in place, run `install.packages(“devtools
 #### MacOS
 To provide necessary build tools such as C, C++, and Fortran compilers, install Xcode from the App Store or by running `xcode-select --install`. Afterward, install the devtools R package by running `install.packages("devtools")` in an R session. 
 
-## Building and installing the kboolnet R package
+## 3. Building and installing the kboolnet R package
 kboolnet depends on R packages located in the [Bioconductor](https://www.bioconductor.org/) repository. In order to install them, the BiocManager R package manager is required. BiocManager can be installed by running the following in an R shell: 
 
 ```
@@ -110,7 +110,7 @@ Verify the installation by running `library(kboolnet)` in an R shell; if properl
 ## Optional: install BioNetGen
 To allow for BioNetGen rule-based reaction modeling, install BioNetGen 2.5.2 by downloading and extracting the appropriate archive from https://github.com/RuleWorld/bionetgen/releases/tag/BioNetGen-2.5.2
 
-## Set up kboolnet package
+## 4. Configure the kboolnet package
 Now that the kboolnet R package has been installed, it must be properly configured. This is accomplished by running the following commands in an R shell and following the prompts:
 ```
 `library(kboolnet)`
