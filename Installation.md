@@ -123,11 +123,11 @@ Most users will find the default configuration values (displayed in parentheses 
 ## A (highly) abridged version of the above 4 steps:
 * Install python3 + pip
 * Install rxncon and openpyxl using pip (`python -m pip install rxncon openpyxl`)
-* Install R
+* Install R version 4.0 or greater
 * Install system dependencies for an R build environment
     * Windows: RTools
     * MacOS: Xcode
-    * Linux: many, many system libraries; R will tell you which ones to install during devtools R package installation
+    * Linux: many, many system libraries; R will tell you which ones to install during the devtools R package installation
 * Install devtools R package (`install.packages("devtools")`)
 * Install BiocManager R package (`install.packages("BiocManager"); BiocManager::install("remotes")`)
 * Install kboolnet R package (`BiocManager::install("Kufalab-UCSD/kboolnet")`)
