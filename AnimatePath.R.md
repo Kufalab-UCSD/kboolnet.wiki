@@ -14,7 +14,7 @@ Example animation:
 
 ### Generating input files
 
-The required regulatory graph can be generated using the [[PlotPath.R]] script, or by directly calling the `rxncon2regulatory.py` script on a model `.xlsx` file.
+The required regulatory graph can be generated using the [[PlotModules.R]] script, or by directly calling the `rxncon2regulatory.py` script on a model `.xlsx` file.
 
 Paths for animation can be generated using [[VerifyModel.R]] or [[BoolNetSim.R]].
 
