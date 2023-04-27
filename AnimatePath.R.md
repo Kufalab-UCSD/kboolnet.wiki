@@ -8,7 +8,7 @@ Example animation:
 
 ## Dependencies
 
-`AnimatePath.R` depends on `imagemagick` to create an animation from the still frames.
+`AnimatePath.R` depends on Cytoscape to display the rxncon network and `imagemagick` to create an animation from the still frames.
 
 ## Before running
 
