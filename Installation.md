@@ -115,8 +115,8 @@ To allow for BioNetGen rule-based reaction modeling, install BioNetGen 2.5.2 by 
 ## 4. Configure the kboolnet package
 Now that the kboolnet R package has been installed, it must be properly configured. This is accomplished by running the following commands in an R shell and following the prompts:
 ```
-`library(kboolnet)`
-`setupKboolnet()`
+library(kboolnet)
+setupKboolnet()
 ```
 Most users will find the default configuration values (displayed in parentheses before each prompt) appropriate. To keep the default value for a prompt, simply press the Enter key.
 
