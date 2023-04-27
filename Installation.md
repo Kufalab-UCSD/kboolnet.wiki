@@ -1,4 +1,4 @@
-The kboolnet package and associated dependencies can be installed locally/manually or can be accessed via a prebuilt Docker container.
+The kboolnet package and associated dependencies can be installed locally/manually or via a Docker container.
 
 # Local/manual installation
 The installation of kboolnet consists of four main tasks: 1. installing python, rxncon, and its dependencies, 2. installing R and setting up an R build environment, 3. installing the kboolnet R package, and 4. configuring the kboolnet package.
@@ -9,6 +9,8 @@ Manual installation has been tested on the following platforms:
 - Fedora 37
 - CentOS 7
 - MacOS 13.2.1
+
+If you're really in a hurry, there is an abridged version of the manual installation instructions [here](https://github.com/Kufalab-UCSD/kboolnet/wiki/Installation#a-highly-abridged-version-of-the-above-4-steps).
 
 ## 1. Installing python3, pip, rxncon, and relevant python dependencies
 
