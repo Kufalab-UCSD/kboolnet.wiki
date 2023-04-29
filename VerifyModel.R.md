@@ -15,7 +15,7 @@ Parameters should be set in a config file (`VerifyModel.R /path/to/config.R`, se
 - `file`: Path to master rxncon file.
 - `driveFile`: Name or URL of master rxncon file on Google Drive (mutually exclusive with `file`)
 - `modules`: Comma-separated modules to be loaded from master rxncon file. Omit this argument or leave it blank to load all modules.
-- `minQuality`: Minimum quality for a rxncon rule to be loaded, default: 0. Rules without a quality tag are always loaded (Is this a good default behavior, or should it be changed?)
+- `minQuality`: Minimum quality for a rxncon rule to be loaded, default: 0. Rules without a quality tag are always loaded
 - `out`: Folder to which output files will be written, default: `./`
 - `rounds`: Maximum number of rounds of simulation VerifyModel.R will perform before stopping (default = 20)
 - `runs`: Named list, where each entry represents a specific set of conditions under which the model will be simulated. Each entry in the list is itself a list with the following entries:
