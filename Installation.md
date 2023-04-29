@@ -109,8 +109,14 @@ install.packages(pkg_build)
 
 Verify the installation by running `library(kboolnet)` in an R shell; if properly installed, no errors will be reported.
 
-## Optional: install BioNetGen
+## Dependencies for optional features
+
+### BioNetGen rule-based pseudo-quantitative modeling
 To allow for BioNetGen rule-based reaction modeling, install BioNetGen 2.5.2 by downloading and extracting the appropriate archive from https://github.com/RuleWorld/bionetgen/releases/tag/BioNetGen-2.5.2
+
+### Simulation animation
+To enable animation of simulation trajectories using the `AnimatePath.R` script, Cytoscape 3 and `imagemagick` are required. Installation instructions for Cytoscape are available here: http://manual.cytoscape.org/en/stable/Launching_Cytoscape.html. `imagemagick` can be installed using your system package manager or by following the installation instructions available here: https://imagemagick.org/script/download.php
+
 
 ## 4. Configure the kboolnet package
 Now that the kboolnet R package has been installed, it must be properly configured. This is accomplished by running the following commands in an R shell and following the prompts:
